@@ -1,6 +1,5 @@
 #EXTM3U refresh="30" x-auto-reload="true" player-buffer="20"
 #EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=1
 
 
 ================================== Nasional ===========================================================>
